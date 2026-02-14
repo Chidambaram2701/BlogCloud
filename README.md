@@ -30,7 +30,7 @@ Before you begin, ensure you have the following installed:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/BlogCloud.git
+git clone https://github.com/Chidambaram2701/BlogCloud.git
 cd cloudblog-platform
 ```
 
