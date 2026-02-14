@@ -31,10 +31,22 @@ Before you begin, ensure you have the following installed:
 
 ```bash
 git clone https://github.com/Chidambaram2701/BlogCloud.git
-cd cloudblog-platform
+cd cloudblog-platform/cloudblog-backend
+npm install
+node server.js
 ```
 
-### 2. Install Dependencies
+### 5. Configure Backend
+
+Create a `.env` file in `cloudblog-backend` with:
+
+```env
+PORT=5000
+DB_HOST=localhost
+DB_USER=root
+DB_PASSWORD=
+DB_NAME=cloudblog_db
+```
 
 ```bash
 npm install
